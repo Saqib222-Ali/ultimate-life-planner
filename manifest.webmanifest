@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Ultimate Life Planner 2027",
+  "short_name": "Life Planner",
+  "description": "Your personal offline life planner for goals, tasks, habits and routines.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8F5EF",
+  "theme_color": "#B68A53",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
