@@ -1,0 +1,58 @@
+ULTIMATE LIFE PLANNER 2027 - UPDATE INSTRUCTIONS
+================================================
+
+IMPORTANT: Upload only the files inside the folder "upload-these-files".
+Do NOT upload this READ-ME-FIRST.txt file (your GitHub repository is public).
+
+MOBILE UI/UX POLISH (design only - no features or logic changed)
+- Phone layout rebuilt: task/routine/habit names now show fully (they were cut off), controls sit on a tidy second line.
+- Bigger tap targets (44px buttons and fields), larger checkboxes, bigger slider thumb, bigger habit circles.
+- Form fields use 16px text so iPhone Safari no longer zooms in when you tap a field.
+- "Add" rows now put the title + Add button first, options underneath.
+- Cleaner pills/buttons, styled file picker, 2-column Yearly months, segmented Month/Week/Day tabs.
+- Bottom bar: bigger icons, edge shadows, and it slides to the active tab.
+- Works in light, dark and all 4 themes. Desktop layout is unchanged (changes apply to screens up to 800px wide).
+- Everything lives in one block: <style id="mobile-polish"> in index.html (plus a tiny UI-only script at the end).
+  To undo the whole upgrade, delete those two blocks. sw.js cache name was bumped to v5 so phones pick up the new look.
+
+WHAT IS NEW IN THIS UPDATE
+- Installable app (PWA): works offline, has its own icon, opens full screen.
+- iPhone icon and Android address-bar colour fixed.
+- 4 themes in Settings: Gold, Sage, Rose, Ocean (works with dark mode too).
+- "Load sample data" button in Settings > Data, with "Undo sample data".
+  Loading sample data keeps a copy of the current data, so nothing is lost.
+- Cleaner slider and date fields. Goals page keeps its circle design.
+- Everything from before is still there: backup reminder, backup/restore, help tips.
+
+HOW TO UPDATE YOUR GITHUB REPOSITORY (no Git needed)
+1. Unzip this file on your computer.
+2. Open your repository: github.com/Saqib222-Ali/ultimate-life-planner
+3. Click "Add file" > "Upload files".
+4. Open the folder "upload-these-files" and drag ALL of its contents into the page:
+   index.html, sw.js, manifest.webmanifest, icon.svg, README.md and the "icons" folder.
+   (Dragging the "icons" folder itself works. Same file names replace the old ones.)
+5. Scroll down, keep "Commit directly to the main branch" selected, click "Commit changes".
+6. Wait 1-3 minutes, then open your link:
+   https://saqib222-ali.github.io/ultimate-life-planner/
+7. Press Ctrl+F5 (or Cmd+Shift+R on Mac) once so your browser loads the new version.
+
+TEST CHECKLIST (5 minutes)
+[ ] Settings: tap each theme (Gold, Sage, Rose, Ocean). Colours change and stay after refresh.
+[ ] Settings: switch dark mode on and off. All themes still look good.
+[ ] Settings > Data: tap "Load sample data", confirm, check the example data appears.
+[ ] Then tap "Undo sample data" and confirm your previous data returns.
+[ ] Goals: move a slider. The percentage in the circle updates.
+[ ] Settings > Download backup, then Import it back. Data returns.
+[ ] Android Chrome: menu > "Install app". iPhone Safari: Share > "Add to Home Screen".
+[ ] Open the installed app once, then turn on airplane mode and open it again. It still works.
+
+NOTES FOR CUSTOMERS (also put this in your listing / guide)
+- iPhone/iPad: add the planner to the Home Screen FIRST, then enter your data.
+  The Home Screen app keeps its own data, separate from Safari.
+  If you already entered data in Safari: download a backup there, then import it in the Home Screen app.
+- Data never syncs between devices. Use Download backup / Import to move it.
+- Online fonts are not saved offline. Offline, a similar font is used. Everything still works.
+
+IF SOMETHING GOES WRONG
+- Page looks old: Ctrl+F5. On a phone, close the app and open it again.
+- Want to go back: in GitHub open the file, click "History", choose the old version, and restore it.
